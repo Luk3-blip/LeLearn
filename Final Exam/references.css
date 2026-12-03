@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF2FA;
+    color: #26384A;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173B67;
+    padding: 30px 7% 40px;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 95px;
+    height: 75px;
+    object-fit: contain;
+    background-color: #F5FAFD;
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #FFFFFF;
+}
+
+.logo p {
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+nav {
+    margin-top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2DAD91;
+    color: #FFFFFF;
+}
+
+/* HERO */
+
+.references-hero {
+    background: linear-gradient(120deg, #173B67, #286A8F);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #70E0C2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.references-hero h1 {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.references-hero p {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+/* BUTTON */
+
+.button {
+    display: inline-block;
+    background-color: #1E7D67;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #176450;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.introduction h2,
+.references-section h2,
+.media-references h2 {
+    color: #173B67;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.introduction p {
+    max-width: 800px;
+    margin: auto;
+    color: #526477;
+}
+
+/* EDUCATIONAL SOURCES */
+
+.references-section {
+    background-color: #FFFFFF;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section-description {
+    color: #647487;
+    margin-bottom: 35px;
+}
+
+.reference-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.reference-card {
+    background-color: #F5F8FC;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #2DAD91;
+}
+
+.reference-card h3 {
+    color: #173B67;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.reference-card p {
+    color: #526477;
+    margin-bottom: 12px;
+}
+
+.reference-card a {
+    color: #176B56;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.reference-card a:hover {
+    text-decoration: underline;
+}
+
+/* MEDIA REFERENCES */
+
+.media-references {
+    padding: 65px 7%;
+}
+
+.media-references > p {
+    color: #526477;
+    margin-bottom: 25px;
+}
+
+.credit-box {
+    background-color: #FFFFFF;
+    padding: 28px;
+    border-radius: 8px;
+    border-left: 5px solid #2DAD91;
+    margin-bottom: 40px;
+}
+
+.credit-box h3 {
+    color: #173B67;
+    margin-bottom: 15px;
+}
+
+.credit-box p {
+    color: #526477;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* PROJECT NOTE */
+
+.project-note {
+    background-color: #173B67;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 65px 10%;
+}
+
+.project-note h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.project-note p {
+    max-width: 750px;
+    margin: 0 auto 15px;
+}
+
+.project-note .button {
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #102B4D;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .reference-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .references-hero {
+        padding: 70px 7%;
+    }
+
+    .references-hero h1 {
+        font-size: 32px;
+    }
+
+    .introduction h2,
+    .references-section h2,
+    .media-references h2,
+    .project-note h2 {
+        font-size: 25px;
+    }
+
+    .credit-box {
+        padding: 20px;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 55px;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 6px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid #F4C95D;
+    outline-offset: 4px;
+}

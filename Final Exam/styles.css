@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF2FA;
+    color: #26364A;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173B67;
+    color: white;
+    padding: 20px 8%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    color: #D5E6F7;
+    font-size: 14px;
+}
+
+nav {
+    margin-top: 18px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2DAD91;
+    color: #FFFFFF;
+}
+
+/* HERO */
+
+#hero {
+    background-color: #173B67;
+    color: white;
+    text-align: center;
+    padding: 100px 10%;
+}
+#hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #FFFFFF;
+}
+#hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+#hero a {
+    display: inline-block;
+    background-color: #2DAD91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+
+main section {
+    padding: 60px 8%;
+}
+
+main section h2 {
+    color: #173B67;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#categories {
+    background-color: white;
+}
+
+#categories article,
+#featured-resources article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    margin: 1%;
+    padding: 25px;
+    background-color: #EAF2FA;
+    border-radius: 10px;
+}
+
+article h3 {
+    color: #173B67;
+    margin-bottom: 10px;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #16836F;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#why-skillbridge {
+    background-color: #DCEBE8;
+}
+
+#why-skillbridge ul {
+    padding-left: 25px;
+}
+
+#featured-resources {
+    background-color: white;
+}
+
+#learning-videos {
+    background-color: #EAF2FA;
+}
+
+#get-started {
+    background-color: #2DAD91;
+    color: white;
+    text-align: center;
+}
+
+#get-started h2 {
+    color: white;
+}
+
+#get-started a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #173B67;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* IMAGES AND CARDS */
+
+.category-card img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#hero .category-card img {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto 10px;
+}
+
+/* removes the space below the standalone "Web Development" cards */
+.category-card.no-gap {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.category-card.no-gap h3 {
+    margin-bottom: 0;
+    line-height: 1.2;
+}
+
+#why-us img {
+    width: 100%;
+    max-width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #173B67;
+    color: white;
+    text-align: center;
+    padding: 30px 8%;
+}
+
+footer h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+    nav ul {
+        gap: 12px;
+    }
+
+    #hero h2 {
+        font-size: 30px;
+    }
+
+    #categories article,
+    #featured-resources article {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #hero .category-card img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+}
+.hero-label {
+    color: #70E0C2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+footer a,
+footer a:visited {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #72E0C1;
+    text-decoration: underline;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin-bottom: 6px;
+}
+
+
+#intro-video {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+#intro-video .section-heading {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.video-container {
+    max-width: 850px;
+    width: 100%;
+    margin: 30px auto;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+

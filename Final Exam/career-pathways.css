@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EAF2FA;
+    color: #173B67;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173B67;
+    color: white;
+    padding: 30px 7% 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 95px;
+    height: 75px;
+    object-fit: contain;
+    background-color: #F5FAFD;
+    display: block;
+}
+
+.logo h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+.logo p {
+    font-size: 14px;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+nav {
+    margin-top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+nav ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #2DAD91;
+    color: #FFFFFF;
+}
+
+a:focus-visible {
+    outline: 3px solid #F4C95D;
+    outline-offset: 4px;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #173B67;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+/* CAREER INTRODUCTION */
+
+#career-intro {
+    text-align: center;
+    padding: 45px 30px;
+}
+
+#career-intro p {
+    max-width: 750px;
+    margin: 0 auto 15px;
+}
+
+/* CAREER OPTIONS */
+
+#career-options {
+    text-align: center;
+}
+
+.career-card {
+    background-color: #EAF2FA;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 750px;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.career-card:hover {
+    transform: translateY(-4px);
+}
+
+.career-card img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 0 auto 20px;
+}
+
+.career-card h3 {
+    color: #173B67;
+    margin-bottom: 10px;
+}
+
+.career-card h4 {
+    color: #1E7D67;
+    margin: 15px 0 8px;
+}
+
+.career-card ul {
+    padding-left: 25px;
+}
+
+.career-card li {
+    margin-bottom: 5px;
+}
+
+/* CAREER PREPARATION */
+
+#career-preparation {
+    padding: 35px;
+}
+
+#career-preparation ol {
+    padding-left: 25px;
+}
+
+#career-preparation li {
+    margin-bottom: 8px;
+}
+
+/* CALL TO ACTION */
+
+#career-cta {
+    text-align: center;
+    background-color: #173B67;
+    color: #FFFFFF;
+}
+
+#career-cta h2 {
+    color: #FFFFFF;
+}
+
+#career-cta p {
+    color: #DCE9F5;
+}
+
+#career-cta a {
+    display: inline-block;
+    background-color: #1E7D67;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    margin-top: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#career-cta a:hover {
+    background-color: #176450;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #173B67;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer h3 {
+    margin-bottom: 5px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .career-card img {
+        height: 220px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .logo img {
+        width: 80px;
+        height: 62px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    main {
+        width: 94%;
+    }
+
+    #career-intro {
+        padding: 30px 20px;
+    }
+
+    .career-card {
+        padding: 18px;
+    }
+
+    .career-card img {
+        height: 190px;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 6px;
+    }
+
+    nav ul li a {
+        padding: 7px 9px;
+        font-size: 13px;
+    }
+}
